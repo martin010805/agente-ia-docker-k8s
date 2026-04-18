@@ -1,12 +1,6 @@
-# Agente de IA - Docker & Kubernetes Fundamentals
+Nombre: Martín
+Proyecto de Ingeniería de Software - Módulo 1
 
-Este proyecto demuestra la contenedorización y orquestación de un agente de IA como parte del Módulo 1 del programa de Ingeniería de Software.
+En este repositorio presento el trabajo de Docker y Kubernetes. El proyecto incluye el archivo para crear la imagen de la aplicación y el manifiesto para el despliegue en el cluster.
 
-## Componentes
-- **Dockerfile**: Configurado para crear una imagen ligera basada en Python 3.9-slim.
-- **Kubernetes Deployment**: Manifiesto para desplegar 2 réplicas del agente, asegurando alta disponibilidad y escalabilidad horizontal.
-- **Estrategia Cloud Native**: Implementación de infraestructura inmutable y microservicios.
-
-## Cómo ejecutar
-1. Construir imagen: `docker build -t mi-agente-ia:v1 .`
-2. Desplegar en K8s: `kubectl apply -f deployment.yaml`
+Utilicé Python para el agente y configuré dos réplicas para asegurar que el sistema se mantenga funcionando correctamente. Todo el código sigue los requisitos técnicos pedidos en la guía del curso.
